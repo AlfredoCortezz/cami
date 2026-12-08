@@ -1,6 +1,6 @@
 ﻿# Nuestro Calendario de Recuerdos
 
-Experiencia web romántica (Next.js + Tailwind + Framer Motion) para guardar recuerdos en formato calendario/álbum.
+Calendario de adviento: experiencia web romántica (Next.js + Tailwind + Framer Motion) para guardar recuerdos en formato calendario/álbum.
 
 ## Ejecutar
 
